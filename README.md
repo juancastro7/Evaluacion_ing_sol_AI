@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ingeniería de Soluciones con Inteligencia Artificial
 
 Este repositorio contiene todos los materiales, ejemplos y prácticas del curso **Ingeniería de Soluciones con Inteligencia Artificial**. El curso está organizado en tres grandes módulos (RA), cada uno con submódulos (IL) y ejemplos prácticos en Python y Jupyter.
@@ -111,3 +112,7 @@ Para un aprendizaje más visual, puedes seguir la lista de reproducción complet
 ---
 
 ¡Explora, experimenta y aprende a construir soluciones de IA listas para producción!
+=======
+# Evaluacion_ing_sol_AI
+prueba
+>>>>>>> 2a403de2b02d658a12145cf935863a1539563cc2
